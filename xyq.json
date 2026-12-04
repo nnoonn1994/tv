@@ -83,19 +83,6 @@
       ]
     },
     {
-      "key": "卧龙资源",
-      "name": "卧龙横川",
-      "type": 1,
-      "api": "https://collect.wolongzyw.com/api.php/provide/vod/?ac=detail",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2,
-      "categories": [
-        "伦理片"
-      ]
-    },
-    {
       "key": "暴风吧",
       "name": "暴风破屿",
       "type": 1,
@@ -108,7 +95,7 @@
       "key": "tyzy",
       "name": "天涯寄舟",
       "type": 1,
-      "api": "https://caiji.chinashushu.dpdns.org/p/tianya?url=https%3A%2F%2Fty.tyyszy5.com%2Fapi.php%2Fprovide%2Fvod%2F%3Fac%3Dlist",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/tianya?url=https%3A%2F%2Ftyyszyapi.com%2Fapi.php%2Fprovide%2Fvod%2F",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -122,7 +109,7 @@
       "key": "csp_xml_无尽",
       "name": "无尽星墟",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=detail",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/wujin?url=https%3A%2F%2Fapi.wujinapi.me%2Fapi.php%2Fprovide%2Fvod%2F%3Fac%3Ddetail",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -137,7 +124,7 @@
       "key": "csp_xml_新浪",
       "name": "新浪寻屿",
       "type": 1,
-      "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/?ac=detail",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/xinlang?url=https%3A%2F%2Fapi.xinlangapi.com%2Fxinlangapi.php%2Fprovide%2Fvod%2F",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -178,7 +165,7 @@
       "key": "ruyi",
       "name": "如意安澜",
       "type": 1,
-      "api": "https://caiji.chinashushu.dpdns.org/p/ruyi?url=https%3A%2F%2Fbycj.rytvapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/ruyi?url=https%3A%2F%2Fbycj.rytvapi.com%2Fapi.php%2Fprovide%2Fvod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -187,7 +174,7 @@
       "key": "极速",
       "name": "极速横霄",
       "type": 1,
-      "api": "https://caiji.chinashushu.dpdns.org/p/jisu?url=https%3A%2F%2Fjszyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/jisu?url=https%3A%2F%2Fjszyapi.com%2Fapi.php%2Fprovide%2Fvod%2F%3Fac%3Dvideolist",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -200,7 +187,7 @@
       "key": "baidu",
       "name": "百度观星",
       "type": 1,
-      "api": "https://caiji.chinashushu.dpdns.org/p/baidu?url=https%3A%2F%2Fapi.apibdzy.com%2Fapi.php%2Fprovide%2Fvod",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/baidu?url=https%3A%2F%2Fapi.apibdzy.com%2Fapi.php%2Fprovide%2Fvod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -223,7 +210,7 @@
       "key": "jinying",
       "name": "金鹰归峦",
       "type": 1,
-      "api": "https://caiji.chinashushu.dpdns.org/p/jinying?url=https%3A%2F%2Fjinyingzy.com%2Fapi.php%2Fprovide%2Fvod",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/jinying?url=https%3A%2F%2Fjinyingzy.com%2Fapi.php%2Fprovide%2Fvod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -261,7 +248,7 @@
       "key": "hongniu",
       "name": "红牛惊尘",
       "type": 1,
-      "api": "https://caiji.chinashushu.dpdns.org/p/hongniu?url=https%3A%2F%2Fwww.hongniuzy2.com%2Fapi.php%2Fprovide%2Fvod",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/hongniu?url=https%3A%2F%2Fwww.hongniuzy2.com%2Fapi.php%2Fprovide%2Fvod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -305,7 +292,7 @@
       "key": "zuida",
       "name": "最大临霄",
       "type": 1,
-      "api": "https://caiji.chinashushu.dpdns.org/p/zuida?url=https%3A%2F%2Fapi.zuidapi.com%2Fapi.php%2Fprovide%2Fvod%2F",
+      "api": "https://fdwk.huangjiaju.ccwu.cc/p/zuida?url=https%3A%2F%2Fapi.zuidapi.com%2Fapi.php%2Fprovide%2Fvod%2F",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -937,5 +924,5 @@
     "cms.qdwght.com"
   ],
   "wallpaper": "https://深色壁纸.xxooo.cf",
-  "logo": "hcnz.gif"
+  "logo": "./hcnz.gif"
 }
